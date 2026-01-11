@@ -1,0 +1,17 @@
+[project]
+name = "drx"
+version = "0.1.0"
+description = "Procesamiento de datos de DRX y generación de gráficos de barras apiladas"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
+    "kaleido>=1.2.0",
+    "matplotlib>=3.10.0",
+    "numpy>=1.26.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.0",
+    "plotly>=6.5.1",
+]
+
